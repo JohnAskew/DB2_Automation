@@ -1,4 +1,4 @@
-#!/bin/ksh
+#!/bin/ksh 
 # name: jess_mon_db_files.ksh
 # desc: monitor file system capacity
 #       for db. Uses thresholds to 
